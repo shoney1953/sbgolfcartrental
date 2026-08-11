@@ -234,7 +234,7 @@ $today = date("m-d-Y");
                 echo '</div>';
             ?>
               </div> 
-             <button name="SubmitContractInfo">Submit Information</button>
+             <button name="SubmitContractInfo" id="submitContractInfo">Submit Contract Information</button>
             </form>
 
             </form>

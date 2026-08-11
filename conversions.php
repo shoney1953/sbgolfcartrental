@@ -34,20 +34,23 @@ session_start();
             <h2>Lithium Battery Conversions</h2>
             <div class="form-grid3">
               <div>
-          <legend>Golf Cart 36/48 volt conversions start at $1500/$1700</legend>
+          <legend>Golf Cart 36/48 volt conversions start at $1800</legend>
         <ol class="olindent">
-          <li>105 ah lithium battery</li>
+       
+          <li>100 ah lithium battery</li>
           <li>On board charger</li>
           <li>115 volt charging port</li>
-          <li>% charge LCD indicator</li>
+          <li>% charge LCD indicator with wifi</li>
+          <li>DC to DC converter</li>
           <li>No wiring or solenoid changes</li>
+          <li>Club Carts will have the OBC removed</li>
         </ol>
                 <img  class="batteryImage rotate-90" src="img/Battery2.jpg" alt="Service example 1"
         title="Example of a 48 volt lithium conversion on an older Club Car">
               </div>
 
   <div>
-        <legend>Premium Golf Cart 36 and 48 volt conversions start at $2000</legend>
+        <legend>Premium Golf Cart 36 and 48 volt conversions start at $2200</legend>
         <ol class="olindent">
           <li>105 ah lithium battery</li>
           <li>On board charger</li>
