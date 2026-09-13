@@ -32,13 +32,7 @@ session_start();
 
         <div class="content">
          <div class="form-grid2">
-         <div>
-           <h1><legend>Contact Brian Hand</legend></h1>
-           <h2>Phone: 512 751-7280 </h2>
-            <h2>Email: brianhand1@hotmail.com </h2>
-            <h2><a href="mailto:brianhand1@hotmail.com?subject=Golf Cart Rental Information">
-                       Click to Email Brian</a>
-         </div>
+       
          <div>
             <h1><legend>Contact Ron Bouchard</legend></h1>
             <h2>Phone: 503 949-4955</h2>
@@ -46,7 +40,13 @@ session_start();
             <h2><a href="mailto:ronniebouchard58@gmail.com?subject=Golf Cart Rental Information">
                        Click to Email Ron</a>
          </div>
-
+          <div>
+           <h1><legend>Contact Brian Hand</legend></h1>
+           <h2>Phone: 512 751-7280 </h2>
+            <h2>Email: brianhand1@hotmail.com </h2>
+            <h2><a href="mailto:brianhand1@hotmail.com?subject=Golf Cart Rental Information">
+                       Click to Email Brian</a>
+         </div>
          </div>
         </div>
 
