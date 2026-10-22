@@ -32,23 +32,23 @@ session_start();
    
         <div class="content">
             <h1>Golf Cart 2026/2027 Rental Rates</h1>
-            <h3>Yearly Rate $1,680 + tax (6.7%)</h3>
-            <legend>In Season (November through April)</legend>
+            <h3>Yearly Rate $2,500</h3>
+            <legend>In Season (October through April)</legend>
             <ul>
-            <li>$370 per month + tax (6.7%)</li>
-            <li>In Season within SaddleBrooke HOA 1 & HOA2, delivery and pickup are included</li>
+            <li>$395 per month</li>
+            <li">In Season within SaddleBrooke HOA 1 & HOA2, delivery and pickup are included</li>
             <li>Saddlbrooke Ranch delivery and pickup has one-time delivery and pickup fee of $75.<h3>
            
-            <li>In Season rental minimum is one month, however during out of season times, shorter rental periods may be available</li>
+            <li style="font: bold">In Season rental minimum is one month, however during out of season times, shorter rental periods may be available</li>
              </ul> 
             <legend>Out of Season (May through September)</legend>
             <ul>
-            <li>Weekly Rate per day $18.00 + tax (6.7%)</li>
-            <li>Less than a week $23.00 per day + tax (6.7%)</li>
+            <li>Weekly Rate $140</li>
+            <li>Less than a week $25.00 per day</li>
             <li>Out of Season weekly and daily cart rentals within SaddleBrooke HOA1 & HOA2 require customer pickup and return within Saddlebrooke.</li>
             </ul>
   
-            
+            <h3> Call for Pricing on 4 seat cars</h3>
 
   <h3><a href="contact.php">Contact Us</a></h3>
             
