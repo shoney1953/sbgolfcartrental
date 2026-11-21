@@ -108,7 +108,7 @@ class ContractInfo {
 
 
           // Prepare statement
-          $stmt = $this->conn->prepare($query);
+                 $stmt = $this->conn->prepare($query);
 
           // Clean data
  
