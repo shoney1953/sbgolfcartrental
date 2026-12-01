@@ -9,6 +9,7 @@ $tempContractInfo = $_SESSION['tempcontractinfo'];
 if (isset($_POST['submitEmailContract'])) {
 
 
+
 $database = new Database();
 $db = $database->connect();
 $contractInfo = new ContractInfo($db);
@@ -43,6 +44,7 @@ $toCC3 = $brian;
 $fromEmailName = 'Saddlebrooke Golf Cart Rentals, LLC';
 // $mailAttachment = "../attachments/RentalContract".$tempContractInfo['lastname'].$tempContractInfo['firstname'].$today.".PDF";
 $mailAttachment = $_POST['attachment'];
+
 $mailAttachment2 = "";
 $replyTopic = "Golf Cart Rental Contract";
 $emailBody = 'Thanks, '.$tempContractInfo['firstname']." ".$tempContractInfo['lastname']." for doing business with us!<br>";

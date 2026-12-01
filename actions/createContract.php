@@ -1,11 +1,6 @@
 <?php
 session_start();
 
-// require_once '../config/Database.php';
-// require_once '../models/ContractInfo.php';
-// $database = new Database();
-// $db = $database->connect();
-// $contractInfo = new ContractInfo($db);
 $_SESSION['tempcontractinfo'] = [];
 $tempContractInfo = [];
 
@@ -35,14 +30,12 @@ if ( isset($_POST['SubmitContractInfo'])) {
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" 
-        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous"> -->
     <link rel="stylesheet" href="../css/style.css?v=3">
     <title>SaddleBrooke Golf Cart Rentals - Checklist</title>
-    <!-- <link rel="icon" type="image/x-icon" href="favicon.ico"> -->
+   
 </head>
 <body>
-<!-- <div class="container-section"> -->
+
 <nav class="nav">
     <div class="container">
         <ul>
@@ -64,35 +57,20 @@ if ( isset($_POST['SubmitContractInfo'])) {
           <?php
       
           echo "<li>First Name: ".$tempContractInfo['firstname']." </li>";
- 
-    
           echo "<li>Last Name: ".$tempContractInfo['lastname']." </li>";
-     
-    
           echo "<li>Cell Phone: ".$tempContractInfo['cellphone']." </li>";
-  
-    
           echo "<li>Email: ".$tempContractInfo['email']." </li>";
-      
-     ;
           echo "<li>Driver's license number: ".$tempContractInfo['dlnum']." State: ".$tempContractInfo['dlstate']." Expires: ".$tempContractInfo['dlexp']." </li>";
-  
-          echo "<li> Rental Address: ".$tempContractInfo['rentaladdr']." </li>";
-      
-;
+          echo "<li> Rental Address: ".$tempContractInfo['rentaladdr']." </li>";   
           echo "<li> Saddlebrooke Area: ".$tempContractInfo['saddlebrookearea']." </li>";
-
-     
           echo "<li>Rental Start: ".$tempContractInfo['rentstart']." </li>";
-
-    
           echo "<li> Rental Return: ".$tempContractInfo['rentend']." </li>";
           echo "<li> Mailed $100 check: ".$tempContractInfo['checkmailed']." </li>";
 
   
           ?>
           </ul>
-             <h3><a href="createContractPdf.php">Confirm Information and Create Contract</a></h3>
+             <h3><a href="../actions/createContractPdf.php">Confirm Information and Create Contract</a></h3>
              <?php
              echo "<h3><a href='".$_SESSION['checklist']."?redoinfo'>Return and Correct Information</a><h3>";
              ?>

@@ -52,8 +52,7 @@ $dayOfYear = date('z') + 1;
      $pdf->Cell(11,5,"CELL: ",0,0,"L"); 
        $pdf->SetTextColor(220, 50, 50);
        $pdf->Cell(20,5,$tempContractInfo['cellphone'],0,1,"L"); 
-    //   $pdf->Cell(50,5,"EMAIL: ".$tempContractInfo['email']. "    CELL: ".$tempContractInfo['cellphone'],0,1,"L"); 
-        // $pdf->Cell(50,5,$tempContractInfo['firstname']." ".$tempContractInfo['lastname']."   EMAIL: ".$tempContractInfo['email']. "    CELL: ".$tempContractInfo['cellphone'],0,1,"L"); 
+    
         $pdf->SetTextColor(0, 0, 0);
     $pdf->Cell(35,5,"RENTAL ADDRESS: ",0,0,"L"); 
         $pdf->SetTextColor(220, 50, 50);
@@ -154,8 +153,8 @@ $dayOfYear = date('z') + 1;
   
     $pdf->Cell(200,8,"Renter Signature _______________________________________  Date: ___________________________ ",0,1,"L");  
         
-
-$pdf->Output("F", "../attachments/RentalContract".$tempContractInfo['lastname'].$tempContractInfo['firstname'].$today.".PDF");
+$cleanString = str_replace("'", "", $tempContractInfo['lastname']);
+$pdf->Output("F", "../attachments/RentalContract".$cleanString.$tempContractInfo['firstname'].$today.".PDF");
     
 
 //    $redirect = "Location: ".$_SESSION['homeurl'];
@@ -168,15 +167,13 @@ $pdf->Output("F", "../attachments/RentalContract".$tempContractInfo['lastname'].
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" 
-        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous"> -->
     <link rel="stylesheet" href="../css/style.css?v=3">
 
     <title>SaddleBrooke Golf Cart Rentals - Checklist</title>
-    <!-- <link rel="icon" type="image/x-icon" href="favicon.ico"> -->
+
 </head>
 <body>
-<!-- <div class="container-section"> -->
+
 <nav class="nav">
     <div class="container">
         <ul>
@@ -188,7 +185,8 @@ $pdf->Output("F", "../attachments/RentalContract".$tempContractInfo['lastname'].
  <div class="content">
     <?php
     echo '<h3> Please view the contract below and if you agree to the terms click on Submit Contract</h3><br>';
-        $contract = "../attachments/RentalContract".$tempContractInfo['lastname'].$tempContractInfo['firstname'].$today.".PDF"  ;
+    $cleanString = str_replace("'", "", $tempContractInfo['lastname']);
+        $contract = "../attachments/RentalContract".$cleanString.$tempContractInfo['firstname'].$today.".PDF"  ;
       echo "<form  method='POST' action='emailContract.php'> ";
     echo "<input type='hidden' name='attachment' value='".$contract."'>"; 
     echo "<button class='button' name='submitEmailContract' typr='submit' title='click to submit contract'>Submit Contract</button></p>";
