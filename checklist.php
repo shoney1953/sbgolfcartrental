@@ -264,17 +264,22 @@ $today = date("m-d-Y");
   
   const year = now.getFullYear();
 
-  const day = now.getDate();
+  let day = now.getDate();
+
+if (day < 10) {
+  day = `0${day}`;
+}
 
  let month = now.getMonth();
 month = month + 1;
 
  if (month < 10) {
    compareDate = year + '-' + '0' + month + '-' + day ;
+  
  } else {
     compareDate = year + '-' + month + '-' + day ;
+    console.log(compareDate);
  }
-
 
   if (rentstart < compareDate) {
    
