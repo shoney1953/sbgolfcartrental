@@ -89,7 +89,7 @@ if ($rowCount > 0) {
     </div>  
     <?php  
     if  ((!isset($_SESSION['username'])) || ($_SESSION['username'] === '')) {
-        echo '<form method="POST" action="actions/loginact.php">';
+        echo '<form method="POST" action="actions/logInact.php">';
                
               echo '<fieldset>';
                 echo '<legend> SB GOLF CART ADMINISTRATORS Please Log in here</legend>';
