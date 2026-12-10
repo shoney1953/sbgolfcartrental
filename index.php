@@ -26,8 +26,8 @@ $_SESSION['homeurl'] = $_SERVER['REQUEST_URI'];
         <li><a href="repairs.php">Golf Cart Repairs</a></li>
         <!-- <li><a href="forsale.php">Golf Carts For Sale</a></li> -->
         <li><a href="contact.php">Contact</a></li>
-        <!-- <li><a href="Administration.php">
-                  <img title="Click to go to Admin Functions" src="img/golfcart.png" alt="Admin" style="width:32px;height:32px;"></a></li> -->
+        <li><a href="Administration.php">
+                  <img title="Click to go to Admin Functions" src="img/golfcart.png" alt="Admin" style="width:32px;height:32px;"></a></li>
        
         </ul>
     </div>

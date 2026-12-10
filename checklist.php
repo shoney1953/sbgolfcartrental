@@ -233,9 +233,13 @@ $today = date("m-d-Y");
                
                 echo '</div>';
             ?>
+                     </form>
               </div> 
              <button name="SubmitContractInfo" id="submitContractInfo">Submit Contract Information</button>
-            </form>
+              <form id="contractForm" method="POST" action="actions/createBlankContract.php" >
+                <button name="SubmitBlankContract">Create Blank Contract</button>
+              </form>
+   
 
             </form>
 
