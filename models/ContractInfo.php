@@ -32,7 +32,7 @@ class ContractInfo {
     // Get Users
     public function read() {
       // Create query
-      $query = 'SELECT * FROM ' . $this->table . ' ORDER BY lastname, firstname, rentstart DESC';
+      $query = 'SELECT * FROM ' . $this->table . ' ORDER BY rentstart DESC, lastname, firstname ';
 
       // Prepare statement
       $stmt = $this->conn->prepare($query);
