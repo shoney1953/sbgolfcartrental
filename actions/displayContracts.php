@@ -38,9 +38,8 @@ $allContracts = $_SESSION['allContracts'];
   
    <br><br>
 
-  <div class="form-grid">
-    
-
+    <fieldset>
+   <legend>List of Contracts in the Database</legend>
     <table>
       <thead>
         <tr>
@@ -52,6 +51,7 @@ $allContracts = $_SESSION['allContracts'];
         <th>Rental End</th>
         <th>Address</th>
         <th>SB Area</th>
+        <th>Cart #</th>
         <th>Date Entered</th>
         </tr>
       </thead>
@@ -67,6 +67,7 @@ $allContracts = $_SESSION['allContracts'];
           echo "<td>".$contract['rentend']."</td>";
           echo "<td>".$contract['rentaladdr']."</td>";
           echo "<td>".$contract['sbarea']."</td>";
+            echo "<td>".$contract['cartnum']."</td>";
           echo "<td>".substr($contract['dateentered'],0,10)."</td>";
           echo '<tr>';
         }
@@ -78,7 +79,7 @@ $allContracts = $_SESSION['allContracts'];
 
 
   
-       </div>
+   
 
  </section>
    

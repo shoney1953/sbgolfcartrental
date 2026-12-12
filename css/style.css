@@ -408,7 +408,7 @@ thead tr {
   background-color: var(--table-thead-color);
 }
 thead th {
-  color: var(--button-background3);
+  color: black;
 }
 table {
   width: 90%;
@@ -437,7 +437,7 @@ td {
   width: 90%;
   border: 2px solid rgb(55, 30, 66);
   border-radius: 4px;
-  background: var(--lg);
+  background: var(--table-tr-odd);
   margin: 5px;
   box-shadow: 2px 2px 2px 1px rgba(33, 24, 37, 0.3);
 }
@@ -488,6 +488,8 @@ td {
   margin-bottom: 5px;
   justify-content: left;
   padding: 2px;
+  border: 2px solid rgba(55, 55, 55, 0.5);
+  border-radius: 2px;
 }
 .form-item {
   text-align: left;
@@ -497,8 +499,6 @@ td {
   /* margin-left: 4px;
   margin-right: 4px; */
   padding: 2px 2px;
-  /* border: 1px solid rgba(55, 55, 55, .5);
-  border-radius: 2px; */
 }
 button {
   background-color: var(--button-background3);

@@ -37,6 +37,7 @@ if ($rowCount > 0) {
             'dlstate' => $dlstate,
             'dlexp' => $dlexp,
             'rentstart' => $rentstart,
+             'cartnum' => $cartnum,
             'rentend' => $rentend 
         );
         array_push($allContracts, $contract_item);
@@ -128,19 +129,38 @@ if ($rowCount > 0) {
          
     }
       if (isset($_SESSION['username']) && ($_SESSION['username'] !== '')) {
+        echo '<fieldset>';
+        echo '<legend>Administration Contract Actions</legend>';
         echo '<form method="POST" target="_blank" action="actions/adminreports.php">';
        
- 
-      
-            echo '<button type="submit" name="SubmitReportRentals">REPORT CONTRACTS BY DATE</button> ';  
-   
+        echo '<div class="form-grid">';
+        echo '<div class="form-item">';
+            echo '<button type="submit" name="SubmitReportRentals">REPORT CONTRACTS BY DATE</button> '; 
+       
+
         echo '</form>';
-           echo '<form method="POST" target="_blank" action="actions/displayContracts.php">';
-
-
-            echo '<button type="submit" name="SubmitDisplayRentals">DISPLAY CONTRACTS BY DATE</button> ';  
+         echo '</div>' ;
+         echo '<div class="form-item">';
+             echo '<form method="POST" target="_blank" action="actions/displayContracts.php">';
+             echo '<button type="submit" name="SubmitDisplayRentals">DISPLAY CONTRACTS BY DATE</button> ';  
      
         echo '</form>';
+         echo '</div>' ;
+                echo '<div class="form-item">';
+            echo '<form method="POST" target="_blank" action="actions/displayArchContracts.php">';
+
+
+            echo '<button type="submit" name="SubmitDisplayArchRentals">DISPLAY ARCHIVED CONTRACTS</button> ';  
+     
+        echo '</form>';
+        echo '</div>' ;
+        echo '<div class="form-item">';
+         echo '<form method="POST"  action="actions/editContracts.php">';
+        echo '<button type="submit" name="SubmitEditRentals">EDIT CONTRACT DATA</button> ';  
+        echo '</form>';
+           echo '</div>' ;
+           echo '</fieldset>';
+        echo '</div>';
       }
         
             ?>

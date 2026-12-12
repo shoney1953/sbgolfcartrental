@@ -54,6 +54,18 @@ class ContractInfo {
 
       return $stmt;
     }
+        public function readByName() {
+      // Create query
+      $query = 'SELECT * FROM ' . $this->table . ' ORDER BY lastname, firstname ';
+
+      // Prepare statement
+      $stmt = $this->conn->prepare($query);
+
+      // Execute query
+      $stmt->execute();
+
+      return $stmt;
+    }
     // Get Single Danceclass
     public function read_single() {
         
@@ -85,11 +97,13 @@ class ContractInfo {
           $this->dlstate = $row['dlstate'];
           $this->dlexp = $row['dlexp'] ;
           $this->dateentered = $row['dateentered'] ;
-
+            $this->cartnum = $row['cartnum'] ;
+              $this->cartyear = $row['cartyear'] ;
+                $this->cartcolor = $row['cartcolor'] ;
     }
     
 
-    // Create User
+    // Create Contract
     public function create() {
           // Create query
     
@@ -142,7 +156,68 @@ class ContractInfo {
       return false;
     }
 
+    // Update Contract
+    public function update() {
+          // Create query
+    
+          $query = 'UPDATE ' . $this->table . 
+          ' SET firstname = :firstname, 
+                lastname = :lastname, 
+                cellphone = :cellphone,
+                email = :email,
+                rentaladdr = :rentaladdr, 
+                rentstart = :rentstart , 
+                rentend = :rentend, 
+                saddlebrookearea = :saddlebrookearea, 
+                dlstate = :dlstate, 
+                dlexp = :dlexp, 
+                dlnum = :dlnum,
+                cartnum = :cartnum,
+                cartyear = :cartyear,
+                cartcolor = :cartcolor 
+               WHERE id = :id';
+                       
+   
 
+
+          // Prepare statement
+                 $stmt = $this->conn->prepare($query);
+
+          // Clean data
+ 
+          $this->email = htmlspecialchars(strip_tags($this->email));
+          $this->rentaladdr = htmlspecialchars(strip_tags($this->rentaladdr));
+          $this->firstname = htmlspecialchars(strip_tags($this->firstname));
+          $this->lastname = htmlspecialchars(strip_tags($this->lastname));
+          // Bind data
+            $stmt->bindParam(':id', $this->id);
+          $stmt->bindParam(':firstname', $this->firstname);
+          $stmt->bindParam(':lastname', $this->lastname);
+          $stmt->bindParam(':cellphone', $this->cellphone);
+          $stmt->bindParam(':email', $this->email);
+          $stmt->bindParam(':rentaladdr', $this->rentaladdr);
+          $stmt->bindParam(':rentstart', $this->rentstart);
+          $stmt->bindParam(':saddlebrookearea', $this->saddlebrookearea);
+          $stmt->bindParam(':rentend', $this->rentend);
+          $stmt->bindParam(':dlnum', $this->dlnum);
+          $stmt->bindParam(':dlstate', $this->dlstate);
+          $stmt->bindParam(':dlexp', $this->dlexp);
+          $stmt->bindParam(':cartnum', $this->cartnum);
+          $stmt->bindParam(':cartyear', $this->cartyear);
+          $stmt->bindParam(':cartcolor', $this->cartcolor);
+
+
+          // Execute query
+          if ($stmt->execute()) {
+
+            return true;
+      }
+
+      // Print error if something goes wrong
+      printf("Error: %s.\n", $stmt->error);
+
+      return false;
+    }
    
     // Delete Danceclass
     public function delete() {
