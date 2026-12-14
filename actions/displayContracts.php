@@ -25,7 +25,7 @@ $allContracts = $_SESSION['allContracts'];
         <ul>
 
         <li><a href="../index.php">Home</a></li>
-     
+           <li><a href="../administration.php">Administration</a></li>
 
 
         </ul>

@@ -1,6 +1,7 @@
 <?php
 session_start();
-
+var_dump('create contract');
+var_dump($_POST);
 $_SESSION['tempcontractinfo'] = [];
 $tempContractInfo = [];
 

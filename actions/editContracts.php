@@ -38,14 +38,22 @@ $allContracts = $_SESSION['allContracts'];
 <section  class="content">
   
    <br><br>
+     <div class="form-container">
+     <form method="POST" action="addcontract.php">
+
+         <button class="lst-Btn" type="submit"> Add a new Contract Manually</button>
+
+     </form>  
    <fieldset>
-      <legend> Update information; Check Update then Click on UPDATE button</legend>
-  <form method="POST" action="updatecontract.php">
-  <div class="form-container">
+      <legend> To Manage Contract Information - Click on Update, Archive, or Delete and then on the Update Button</legend>
+
     <?php
+      
+  
      foreach($allContracts as $contract) {
                  
        $cnUpdateChk = "cnupdate".$contract['id'];
+
         $cnDeleteChk = "cndelete".$contract['id'];
          $cnArchiveChk = "cnarchive".$contract['id'];
        $cnlnamID = "cnlnam".$contract['id'];
@@ -59,6 +67,7 @@ $allContracts = $_SESSION['allContracts'];
          $cnsbareaID = "cnsbarea".$contract['id'];
 
        echo '<div class="form-grid">';
+
        echo '<div class="form-item">';
        echo "<h4 class='form-item-title'>Update?</h4>";
           echo "<input type='checkbox' name='".$cnUpdateChk."' title='Check this box to update'>";
@@ -88,7 +97,7 @@ $allContracts = $_SESSION['allContracts'];
           echo '</div>';
              echo '<div class="form-item">';
           echo "<h4 class='form-item-title'>Cell Phone<h4>";
-          echo "<input type='tel' name='".$cnphoneID."' value='".$contract['cellphone']."' 
+          echo "<input type='tel' name='".$cnphoneID."' pattern='[0-9]{3}-[0-9]{3}-[0-9]{4}' value='".$contract['cellphone']."' 
                 title='Enter Contract Phone'>";
           echo '</div>';
           echo '<div class="form-item">';
